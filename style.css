@@ -70,10 +70,13 @@ body {
 
 .app {
     display: grid;
-
+    
+    width: calc(100% - 48px);
     max-width: 1280px;
     margin: 0 auto;
-    padding: 0 24px;
+    
+    border-top: 1px solid var(--border);
+    border-left: 1px solid var(--border);
 }
 
 .message {
@@ -87,7 +90,8 @@ body {
 .category {
     break-inside: avoid;
     padding: 24px;
-    border: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
     scroll-margin-top: 110px;
     transition: border-color 0.2s ease;
 }
@@ -184,21 +188,6 @@ body {
 @media screen and (min-width: 768px){
     .app {
         grid-template-columns: repeat(2, 1fr);
-    }
-
-    .category {
-        &:not(:last-child) {
-            border-right: none;
-        }
-    }
-}
-
-@media screen and (max-width: 767px){
-
-    .category {
-        &:not(:last-child) {
-            border-bottom: none;
-        }
     }
 }
 
