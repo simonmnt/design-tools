@@ -31,6 +31,14 @@
     ]
   },
   {
+    "categorie": "Colors",
+    "liens": [
+      { "nom": "Color Hunt", "url": "https://colorhunt.co/" },
+      { "nom": "Coolors", "url": "https://coolors.co/" },
+      { "nom": "Realtime Colors", "url": "https://www.realtimecolors.com/" }
+    ]
+  },
+  {
     "categorie": "Icons",
     "liens": [
       { "nom": "Phosphor", "url": "https://phosphoricons.com/" },
