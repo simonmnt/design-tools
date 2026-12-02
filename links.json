@@ -5,6 +5,7 @@
       { "nom": "Collect UI", "url": "https://collectui.com/" },
       { "nom": "Craftwork", "url": "https://craftwork.design/curated/websites/" },
       { "nom": "Mobbin", "url": "https://mobbin.com/discover/apps/ios/latest" },
+      { "nom": "Recent", "url": "https://recent.design/" },
       { "nom": "Dribbble", "url": "https://dribbble.com/" },
       { "nom": "Behance", "url": "https://www.behance.net/" },
       { "nom": "Pinterest", "url": "https://pinterest.com/" },
@@ -17,6 +18,7 @@
     "categorie": "Fonts",
     "liens": [
       { "nom": "Fontshare", "url": "https://fontshare.com/" },
+      { "nom": "Fonts In Use", "url": "https://fontsinuse.com/" },
       { "nom": "Google Fonts", "url": "https://fonts.google.com/" },
       { "nom": "Best Free Fonts", "url": "https://bestfreefonts.com/" },
       { "nom": "Pousse ta fonte", "url": "https://www.poussetafonte.com/" }
